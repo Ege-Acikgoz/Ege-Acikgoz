@@ -4,6 +4,7 @@ Computer Engineering student at Üsküdar University, interested in mobile/web d
 Working on sensor data filtering in C++ for an agricultural UGV with IEEE Üsküdar
 💼 Committee Chair of IEEE Üsküdar Computer Society
 
-**Tech:** C++ · JavaScript · TypeScript · React Native · Expo · React · Node.js · Supabase · ROS
+**Tech:** C++ · JavaScript · TypeScript · React Native · Expo · React · Node.js · Supabase 
+
 
 📫 sefaege10@gmail.com
